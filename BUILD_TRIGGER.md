@@ -1,0 +1,1 @@
+This commit triggers the Nova AI Android GitHub Actions build. The APK is a debug build; live AI chat needs a separately configured backend.
